@@ -1,8 +1,8 @@
 # E-Commerce API
 
-A backend E-Commerce API built using **Django** and **Django REST Framework**. The project provides secure JWT authentication, product management, shopping cart functionality, and checkout/order processing through RESTful APIs.
+A backend E-Commerce API built using **Django** and **Django REST Framework**. The project provides secure JWT authentication, product management, shopping cart functionality and checkout/order processing through RESTful APIs.
 
-The API includes authentication and authorization, product CRUD operations, cart management, stock validation, order creation, and checkout processing. All APIs were tested using **Postman**.
+The API includes authentication and authorization, product CRUD operations, cart management, stock validation, order creation and checkout processing. All APIs were tested using **Postman**.
 
 ---
 
