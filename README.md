@@ -761,9 +761,9 @@ This project demonstrates practical backend development concepts including:
 
 # 🎯 Project Objective
 
-The objective of this project was to build a practical backend system that demonstrates how an E-Commerce application handles users, products, shopping carts, inventory, and checkout using RESTful APIs.
+The objective of this project was to build a practical backend system that demonstrates how an E-Commerce application handles users, products, shopping carts, inventory and checkout using RESTful APIs.
 
-The project focuses on backend development, API design, authentication, database relationships, and business logic rather than frontend development.
+The project focuses on backend development, API design, authentication, database relationships and business logic rather than frontend development.
 
 ---
 
