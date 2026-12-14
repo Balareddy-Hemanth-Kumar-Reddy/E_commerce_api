@@ -6,6 +6,7 @@ from .views import (
     product_detail,
     register,
     cart,
+    cart_item_detail,
     checkout,
 )
 
@@ -39,6 +40,12 @@ urlpatterns = [
         "cart/",
         cart,
         name="cart"
+    ),
+
+    path(
+        "cart/items/<int:pk>/",
+        cart_item_detail,
+        name="cart-item-detail"
     ),
     path(
     "checkout/",
